@@ -16,12 +16,21 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/obaid-raja/gb-electricity-demand"><img src="https://raw.githubusercontent.com/obaid-raja/gb-electricity-demand/main/docs/app.png" alt="GB electricity demand forecast app"></a>
+<h3><a href="https://github.com/obaid-raja/gb-electricity-demand">Can You Beat the Grid Operator's Demand Forecast?</a></h3>
+Is Britain's day-ahead electricity demand forecast getting worse as rooftop solar spreads? NESO's error rose from <b>2.1% to 3.3%</b> between 2021 and 2026, with the biggest rise on sunny afternoons. A correction model, tested under NESO's own rules, cut its error by <b>5.2%</b>.
+<br><br><sub>Python · scikit-learn · Streamlit · GitHub Actions</sub>
+<br><i>Live app coming</i> · <a href="https://github.com/obaid-raja/gb-electricity-demand">Code</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/obaid-raja/uk-economy-monitor"><img src="https://raw.githubusercontent.com/obaid-raja/uk-economy-monitor/main/docs/app.png" alt="UK Economy Monitor app"></a>
 <h3><a href="https://github.com/obaid-raja/uk-economy-monitor">UK Economy Monitor</a> <sub>· updated monthly</sub></h3>
 Where is UK inflation heading, and how far can a forecast be trusted? 17 ONS and Bank of England series, refreshed automatically on release days. The CPI forecast beat a no-change benchmark by <b>18%</b> over 11 years of backtests, and every new forecast is scored in public.
 <br><br><sub>Python · statsmodels · Streamlit · GitHub Actions</sub>
 <br><a href="https://uk-economy-monitor.streamlit.app/"><b>▶ Live app</b></a> · <a href="https://github.com/obaid-raja/uk-economy-monitor">Code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/obaid-raja/uk-house-price-affordability"><img src="https://raw.githubusercontent.com/obaid-raja/uk-house-price-affordability/main/docs/app.png" alt="First-time buyer affordability calculator"></a>
 <h3><a href="https://github.com/obaid-raja/uk-house-price-affordability">Can a First-Time Buyer Afford It?</a></h3>
@@ -29,8 +38,6 @@ Prices have fallen relative to pay, so why don't buyers feel it? Land Registry, 
 <br><br><sub>Python · pandas · Plotly · Streamlit</sub>
 <br><a href="https://uk-house-price-affordability.streamlit.app/"><b>▶ Live app</b></a> · <a href="https://github.com/obaid-raja/uk-house-price-affordability">Code</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/obaid-raja/nhs-ae-performance"><img src="https://raw.githubusercontent.com/obaid-raja/nhs-ae-performance/main/docs/app.png" alt="NHS A&E target tracker app"></a>
 <h3><a href="https://github.com/obaid-raja/nhs-ae-performance">NHS A&E Four-Hour Target Tracker</a></h3>
@@ -38,6 +45,8 @@ Can every NHS trust see 82% of A&E patients within four hours by March 2027? Off
 <br><br><sub>Python · pandas · Plotly · Streamlit</sub>
 <br><a href="https://nhs-ae-performance.streamlit.app/"><b>▶ Live app</b></a> · <a href="https://github.com/obaid-raja/nhs-ae-performance">Code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/obaid-raja/uk-gender-pay-gap"><img src="https://raw.githubusercontent.com/obaid-raja/uk-gender-pay-gap/main/docs/app.png" alt="UK gender pay gap explorer app"></a>
 <h3><a href="https://github.com/obaid-raja/uk-gender-pay-gap">UK Gender Pay Gap Explorer</a></h3>
@@ -45,8 +54,6 @@ Is the UK gender pay gap closing, and what drives it? 94,206 official reports, 2
 <br><br><sub>Python · pandas · Plotly · Streamlit</sub>
 <br><a href="https://uk-gender-pay-gap.streamlit.app/"><b>▶ Live app</b></a> · <a href="https://github.com/obaid-raja/uk-gender-pay-gap">Code</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/obaid-raja/raw-material-reorder-planner"><img src="https://raw.githubusercontent.com/obaid-raja/raw-material-reorder-planner/main/docs/app.png" alt="Raw-material reorder planner app"></a>
 <h3><a href="https://github.com/obaid-raja/raw-material-reorder-planner">Raw-Material Reorder Planner</a></h3>
@@ -54,6 +61,8 @@ When should a feed mill order its ingredients, and how much? Holt-Winters foreca
 <br><br><sub>Python · Holt-Winters · Streamlit</sub>
 <br><a href="https://raw-material-reorder-planner-rzestztljzvzswyghm5jbb.streamlit.app/"><b>▶ Live app</b></a> · <a href="https://github.com/obaid-raja/raw-material-reorder-planner">Code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/obaid-raja/uk-online-retail-customer-segmentation"><img src="https://raw.githubusercontent.com/obaid-raja/uk-online-retail-customer-segmentation/main/outputs/figures/1_customers_vs_revenue.png" alt="Customers and revenue by RFM segment"></a>
 <h3><a href="https://github.com/obaid-raja/uk-online-retail-customer-segmentation">UK Online Retail Customer Segmentation</a></h3>
@@ -61,6 +70,7 @@ Which customers drive revenue, and which are slipping away? RFM segments of 5,85
 <br><br><sub>Python · pandas · RFM · Tableau</sub>
 <br><i>Tableau dashboard in progress</i> · <a href="https://github.com/obaid-raja/uk-online-retail-customer-segmentation">Code</a>
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -85,6 +95,7 @@ Which customers drive revenue, and which are slipping away? RFM segments of 5,85
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white)
 ![statsmodels](https://img.shields.io/badge/statsmodels-555)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
 **Methods:** time-series forecasting and backtesting · inventory planning · customer segmentation (RFM) · data validation · survey design · SWOT and root-cause analysis

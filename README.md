@@ -20,7 +20,7 @@
 <h3><a href="https://github.com/obaid-raja/gb-electricity-demand">Can You Beat the Grid Operator's Demand Forecast?</a></h3>
 Is Britain's day-ahead electricity demand forecast getting worse as rooftop solar spreads? NESO's error rose from <b>2.1% to 3.3%</b> between 2021 and 2026, with the biggest rise on sunny afternoons. A correction model, tested under NESO's own rules, cut its error by <b>5.2%</b>.
 <br><br><sub>Python · scikit-learn · Streamlit · GitHub Actions</sub>
-<br><i>Live app coming</i> · <a href="https://github.com/obaid-raja/gb-electricity-demand">Code</a>
+<br><a href="https://gb-electricity-demand.streamlit.app/"><b>▶ Live app</b></a> · <a href="https://github.com/obaid-raja/gb-electricity-demand">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/obaid-raja/uk-economy-monitor"><img src="https://raw.githubusercontent.com/obaid-raja/uk-economy-monitor/main/docs/app.png" alt="UK Economy Monitor app"></a>

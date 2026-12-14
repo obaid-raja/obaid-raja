@@ -15,62 +15,60 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/obaid-raja/gb-electricity-demand"><img src="https://raw.githubusercontent.com/obaid-raja/gb-electricity-demand/main/docs/app.png" alt="GB electricity demand forecast app"></a>
+<td width="50%" valign="top"><a href="https://github.com/obaid-raja/gb-electricity-demand"><img src="https://raw.githubusercontent.com/obaid-raja/gb-electricity-demand/main/docs/app.png" alt="GB electricity demand forecast app"></a>
 <h3><a href="https://github.com/obaid-raja/gb-electricity-demand">Can You Beat the Grid Operator's Demand Forecast?</a></h3>
 Is Britain's day-ahead electricity demand forecast getting worse as rooftop solar spreads? NESO's error rose from <b>2.1% to 3.3%</b> between 2021 and 2026, with the biggest rise on sunny afternoons. A correction model, tested under NESO's own rules, cut its error by <b>5.2%</b>.
 <br><br><sub>Python · scikit-learn · Streamlit · GitHub Actions</sub>
 <br><a href="https://gb-electricity-demand.streamlit.app/"><b>▶ Live app</b></a> · <a href="https://github.com/obaid-raja/gb-electricity-demand">Code</a>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/obaid-raja/uk-economy-monitor"><img src="https://raw.githubusercontent.com/obaid-raja/uk-economy-monitor/main/docs/app.png" alt="UK Economy Monitor app"></a>
+<td width="50%" valign="top"><a href="https://github.com/obaid-raja/uk-flight-punctuality"><img src="https://raw.githubusercontent.com/obaid-raja/uk-flight-punctuality/main/docs/app.png" alt="UK flight punctuality app"></a>
+<h3><a href="https://github.com/obaid-raja/uk-flight-punctuality">Which UK Airports and Airlines Run on Time?</a> <sub>· SQL</sub></h3>
+45 months of Civil Aviation Authority data, analysed in SQL and reconciled with the CAA's own totals. Liverpool is the most punctual UK airport (<b>80%</b>) and Manchester the least (<b>62%</b>). Compared fairly on shared routes, easyJet is level with its rivals despite its low headline ranking.
+<br><br><sub>SQL (DuckDB) · window functions · Python · Streamlit</sub>
+<br><i>Live app coming</i> · <a href="https://github.com/obaid-raja/uk-flight-punctuality">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/obaid-raja/uk-economy-monitor"><img src="https://raw.githubusercontent.com/obaid-raja/uk-economy-monitor/main/docs/app.png" alt="UK Economy Monitor app"></a>
 <h3><a href="https://github.com/obaid-raja/uk-economy-monitor">UK Economy Monitor</a> <sub>· updated monthly</sub></h3>
 Where is UK inflation heading, and how far can a forecast be trusted? 17 ONS and Bank of England series, refreshed automatically on release days. The CPI forecast beat a no-change benchmark by <b>18%</b> over 11 years of backtests, and every new forecast is scored in public.
 <br><br><sub>Python · statsmodels · Streamlit · GitHub Actions</sub>
 <br><a href="https://uk-economy-monitor.streamlit.app/"><b>▶ Live app</b></a> · <a href="https://github.com/obaid-raja/uk-economy-monitor">Code</a>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/obaid-raja/uk-house-price-affordability"><img src="https://raw.githubusercontent.com/obaid-raja/uk-house-price-affordability/main/docs/app.png" alt="First-time buyer affordability calculator"></a>
+<td width="50%" valign="top"><a href="https://github.com/obaid-raja/uk-house-price-affordability"><img src="https://raw.githubusercontent.com/obaid-raja/uk-house-price-affordability/main/docs/app.png" alt="First-time buyer affordability calculator"></a>
 <h3><a href="https://github.com/obaid-raja/uk-house-price-affordability">Can a First-Time Buyer Afford It?</a></h3>
 Prices have fallen relative to pay, so why don't buyers feel it? Land Registry, ONS and Bank of England data for 317 areas: repayments take <b>36% of pay</b> against 26% in 2019, and one median earner can borrow enough in only <b>70 areas</b>.
 <br><br><sub>Python · pandas · Plotly · Streamlit</sub>
 <br><a href="https://uk-house-price-affordability.streamlit.app/"><b>▶ Live app</b></a> · <a href="https://github.com/obaid-raja/uk-house-price-affordability">Code</a>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/obaid-raja/nhs-ae-performance"><img src="https://raw.githubusercontent.com/obaid-raja/nhs-ae-performance/main/docs/app.png" alt="NHS A&E target tracker app"></a>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/obaid-raja/nhs-ae-performance"><img src="https://raw.githubusercontent.com/obaid-raja/nhs-ae-performance/main/docs/app.png" alt="NHS A&E target tracker app"></a>
 <h3><a href="https://github.com/obaid-raja/nhs-ae-performance">NHS A&E Four-Hour Target Tracker</a></h3>
 Can every NHS trust see 82% of A&E patients within four hours by March 2027? Official data for 120 trusts, matched exactly to NHS England's published figures: only <b>14</b> are there, and <b>83</b> need to improve faster than they did last year.
 <br><br><sub>Python · pandas · Plotly · Streamlit</sub>
 <br><a href="https://nhs-ae-performance.streamlit.app/"><b>▶ Live app</b></a> · <a href="https://github.com/obaid-raja/nhs-ae-performance">Code</a>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/obaid-raja/uk-gender-pay-gap"><img src="https://raw.githubusercontent.com/obaid-raja/uk-gender-pay-gap/main/docs/app.png" alt="UK gender pay gap explorer app"></a>
+<td width="50%" valign="top"><a href="https://github.com/obaid-raja/uk-gender-pay-gap"><img src="https://raw.githubusercontent.com/obaid-raja/uk-gender-pay-gap/main/docs/app.png" alt="UK gender pay gap explorer app"></a>
 <h3><a href="https://github.com/obaid-raja/uk-gender-pay-gap">UK Gender Pay Gap Explorer</a></h3>
 Is the UK gender pay gap closing, and what drives it? 94,206 official reports, 2017 to 2025: the gap fell from <b>11.5% to 8.3%</b> for the same employers, and it tracks who holds the top-paid jobs far more than how many women an employer has.
 <br><br><sub>Python · pandas · Plotly · Streamlit</sub>
 <br><a href="https://uk-gender-pay-gap.streamlit.app/"><b>▶ Live app</b></a> · <a href="https://github.com/obaid-raja/uk-gender-pay-gap">Code</a>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/obaid-raja/raw-material-reorder-planner"><img src="https://raw.githubusercontent.com/obaid-raja/raw-material-reorder-planner/main/docs/app.png" alt="Raw-material reorder planner app"></a>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/obaid-raja/raw-material-reorder-planner"><img src="https://raw.githubusercontent.com/obaid-raja/raw-material-reorder-planner/main/docs/app.png" alt="Raw-material reorder planner app"></a>
 <h3><a href="https://github.com/obaid-raja/raw-material-reorder-planner">Raw-Material Reorder Planner</a></h3>
 When should a feed mill order its ingredients, and how much? Holt-Winters forecasts feed an ordering policy with lead times, safety stock and storage limits. In a simulated test year it cut lost output by <b>60%</b> while holding about the same stock.
 <br><br><sub>Python · Holt-Winters · Streamlit</sub>
 <br><a href="https://raw-material-reorder-planner-rzestztljzvzswyghm5jbb.streamlit.app/"><b>▶ Live app</b></a> · <a href="https://github.com/obaid-raja/raw-material-reorder-planner">Code</a>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/obaid-raja/uk-online-retail-customer-segmentation"><img src="https://raw.githubusercontent.com/obaid-raja/uk-online-retail-customer-segmentation/main/outputs/figures/1_customers_vs_revenue.png" alt="Customers and revenue by RFM segment"></a>
+<td width="50%" valign="top"><a href="https://github.com/obaid-raja/uk-online-retail-customer-segmentation"><img src="https://raw.githubusercontent.com/obaid-raja/uk-online-retail-customer-segmentation/main/outputs/figures/1_customers_vs_revenue.png" alt="Customers and revenue by RFM segment"></a>
 <h3><a href="https://github.com/obaid-raja/uk-online-retail-customer-segmentation">UK Online Retail Customer Segmentation</a></h3>
 Which customers drive revenue, and which are slipping away? RFM segments of 5,852 real customers: <b>34%</b> of them bring in <b>79%</b> of revenue, and the segments predicted repeat buying on a six-month holdout.
 <br><br><sub>Python · pandas · RFM · Tableau</sub>
 <br><i>Tableau dashboard in progress</i> · <a href="https://github.com/obaid-raja/uk-online-retail-customer-segmentation">Code</a>
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 
